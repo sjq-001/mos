@@ -1,0 +1,10 @@
+build/
+install/
+log/
+*.pyc
+__pycache__/
+
+Universal_Robots_ROS2_Description/
+Universal_Robots_ROS2_Driver/
+moveit2/
+moveit_resources/
